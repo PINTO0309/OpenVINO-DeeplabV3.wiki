@@ -1,1 +1,2 @@
 - MYRIAD compatible
+- C++ compatible
